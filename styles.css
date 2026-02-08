@@ -1,0 +1,22 @@
+@layer utilities {
+    .text-shadow {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .text-glow-purple {
+        text-shadow: 0 0 5px rgba(127, 90, 240, 0.5), 0 0 10px rgba(127, 90, 240, 0.3);
+    }
+
+    .glass-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    }
+
+    .neon-border-hover:hover {
+        border-color: #7F5AF0;
+        box-shadow: 0 0 15px rgba(127, 90, 240, 0.3);
+    }
+}
